@@ -1,7 +1,10 @@
 // The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping entry.
 // One line in the router's own voice: a paperclip found the reset hole,
 // so the router has been factory settings since Tuesday and no longer
-// remembers the password. Gate 1-200 chars, 113 chars (56.5%).
+// remembers the password. Two beats: paperclip hits the reset hole, then
+// the router has been factory settings since Tuesday. Gate 1-200 chars,
+// 113 chars (56.5%). Entry text is the sealed draft; this revision only
+// clarifies the comment.
 // Writes one line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
